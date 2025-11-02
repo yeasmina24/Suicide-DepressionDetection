@@ -1,0 +1,62 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assessment - Suicide & Depression Detection</title>
+    <link rel="stylesheet" href="{% static 'detection/styles.css' %}">
+</head>
+<body>
+
+<!-- ===== Navbar ===== -->
+<nav class="navbar">
+    <div class="navbar-content">
+        <div class="logo">
+            <span class="logo-text">Suicide & Depression Detection</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="{% url 'home' %}">Home</a></li>
+            <li><a href="{% url 'about' %}">About</a></li>
+            <li><a href="{% url 'assess' %}">Assess</a></li>
+            <li><a href="{% url 'services' %}">Services</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- ===== Assessment Section ===== -->
+<section class="assess-section">
+    <div class="container">
+        <h2>Assess Your Mental Health</h2>
+        <div class="form-wrapper">
+            <form method="POST" id="assessForm">
+                {% csrf_token %}
+                <label for="userInput">How are you feeling today?</label>
+                <textarea name="userInput" id="userInput" rows="6" placeholder="Share your thoughts and feelings..." required>{{ user_input }}</textarea>
+                <button type="submit">Analyze</button>
+            </form>
+
+            {% if result %}
+            <div class="result-box">
+                <h3>Analysis Result</h3>
+                <p style="font-size: 1.3rem; font-weight: 700; margin-bottom: 10px; 
+                   color: {% if result == 'Suicidal' %}#ff4444{% else %}#44ff44{% endif %};">
+                    {{ result }}
+                </p>
+                <p style="color: #333; font-size: 1rem;">{{ suggestion }}</p>
+            </div>
+            {% endif %}
+        </div>
+    </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer class="footer">
+    <div class="footer-container">
+        <p>&copy; 2025 Suicide & Depression Detection. All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="{% static 'detection/animation.js' %}"></script>
+</body>
+</html>

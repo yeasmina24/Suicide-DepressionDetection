@@ -1,0 +1,66 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services - Suicide & Depression Detection</title>
+    <link rel="stylesheet" href="{% static 'detection/styles.css' %}">
+</head>
+<body>
+
+<!-- ===== Navbar ===== -->
+<nav class="navbar">
+    <div class="navbar-content">
+        <div class="logo">
+            <span class="logo-text">Suicide & Depression Detection</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="{% url 'home' %}">Home</a></li>
+            <li><a href="{% url 'about' %}">About</a></li>
+            <li><a href="{% url 'assess' %}">Assess</a></li>
+            <li><a href="{% url 'services' %}">Services</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- ===== Services Section ===== -->
+<section class="services-section">
+    <div class="container">
+        <h2>Our Services</h2>
+        <div class="service-cards">
+            <div class="card">
+                <h3>🧠 AI Detection</h3>
+                <p>Advanced algorithms to identify risk factors and warning signs in real-time.</p>
+            </div>
+            <div class="card">
+                <h3>💭 Emotion Analysis</h3>
+                <p>Comprehensive analysis of depression and mood disorder patterns.</p>
+            </div>
+            <div class="card">
+                <h3>📚 Mental Health Resources</h3>
+                <p>Educational information about mental health and available support.</p>
+            </div>
+            <div class="card">
+                <h3>⚡ Real-time Insights</h3>
+                <p>Instant analysis and feedback on emotional state and wellbeing.</p>
+            </div>
+            <div class="card">
+                <h3>🤝 Support Groups</h3>
+                <p>Connect with communities who understand your journey.</p>
+            </div>
+            
+        </div>
+    </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer class="footer">
+    <div class="footer-container">
+        <p>&copy; 2025 Suicide & Depression Detection. All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="{% static 'detection/animation.js' %}"></script>
+</body>
+</html>

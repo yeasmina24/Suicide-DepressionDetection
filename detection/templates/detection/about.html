@@ -1,0 +1,53 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Suicide & Depression Detection</title>
+    <link rel="stylesheet" href="{% static 'detection/styles.css' %}">
+</head>
+<body>
+
+<!-- ===== Navbar ===== -->
+<nav class="navbar">
+    <div class="navbar-content">
+        <div class="logo">
+            <span class="logo-text">Suicide & Depression Detection</span>
+        </div>
+        <ul class="nav-links">
+            <li><a href="{% url 'home' %}">Home</a></li>
+            <li><a href="{% url 'about' %}">About</a></li>
+            <li><a href="{% url 'assess' %}">Assess</a></li>
+            <li><a href="{% url 'services' %}">Services</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- ===== About Section ===== -->
+<section class="about-section">
+    <div class="container">
+        <h2>About Our Project</h2>
+        <p>Suicide & Depression Detection is a student group project developed to help identify early signs of depression and suicidal tendencies using AI and machine learning. Our mission is to provide mental health support and resources to improve wellbeing.</p>
+
+        <h3>Our Mission</h3>
+        <p>Ensure everyone has access to mental health support and guidance, preventing crises before they escalate through technology-driven solutions.</p>
+
+        <h3>Our Vision</h3>
+        <p>A world where mental health awareness is normalized and accessible to everyone through innovative technological approaches.</p>
+
+        <h3>About This Project</h3>
+        <p>This is an academic group project developed by three students as part of our coursework. We aim to contribute to mental health awareness and early detection using artificial intelligence and natural language processing.</p>
+    </div>
+</section>
+
+<!-- ===== Footer ===== -->
+<footer class="footer">
+    <div class="footer-container">
+        <p>&copy; 2025 Suicide & Depression Detection - Student Project. All rights reserved.</p>
+    </div>
+</footer>
+
+<script src="{% static 'detection/animation.js' %}"></script>
+</body>
+</html>
